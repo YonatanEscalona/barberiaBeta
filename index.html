@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pagina/css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <title>Erosestudio</title>
+</head>
+<body>
+    <nav class="navbar">
+  <div class="nav-container">
+    <!-- Logo -->
+    <div class="nav-logo">
+      <img src="pagina/img/page_logo_4dbd6ff0b3f6ed07.png" alt="Barbería Logo">
+      <span>Erosestudio</span>
+    </div>
+    
+    <!-- Menu de navegación -->
+    <ul class="nav-menu">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#barberos">Barberos</a></li>
+      <li><a href="https://wa.me/959279107" target="_blank">Contactanos</a></li>
+      <li><a href="https://www.instagram.com/erosestudio.cl/">Instagram</a></li>
+    </ul>
+    
+    <!-- Botón de reserva -->
+    <a href="#" class="reserva-btn" onclick="abrirModalReserva()">RESERVA TU HORA</a>
+    
+    <!-- Hamburger menu para móvil -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>¿Ya agendaste tu hora?</h1>
+            <button onclick="abrirModalReserva()">Agenda aquí</button>
+        </div>
+        
+        <!-- Opcional: puntos indicadores -->
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+    <section class="features" id="features">
+  <div class="feature-container">
+    <i class="fa-solid fa-calendar-check"></i>
+    <h2>Agendamiento fácil</h2>
+    <p>Agenda tu hora de forma rápida y sencilla.</p>
+  </div>
+
+  <div class="feature-container">
+    <i class="fa-solid fa-bell"></i>
+    <h2>Recordatorios</h2>
+    <p>Recibe recordatorios para no olvidar tu cita.</p>
+  </div>
+
+  <div class="feature-container">
+    <i class="fa-solid fa-headset"></i>
+    <h2>Soporte 24/7</h2>
+    <p>Estamos aquí para ayudarte en cualquier momento.</p>
+  </div>
+</section>
+
+    <section class="servicios" id="servicios">
+  <h2>Nuestros Servicios</h2>
+  
+  <div class="servicios-grid">
+    <div class="servicio-card">
+      <img src="pagina/img/cortepelo.jpg" alt="Corte de cabello">
+      <h3>Corte Varón</h3>
+      <p>Ya sea que busques un look conservador y elegante o algo más audaz y contemporáneo, nos aseguramos de que salgas de nuestra barbería sintiéndote y luciendo mejor que nunca. Nos tomamos el tiempo para conocer tus preferencias y entender tus necesidades, asegurando que cada corte sea una experiencia relajante y enriquecedora.</p>
+      <p class="precio">$12.000</p>
+      <button class="reservar-btn" onclick="abrirModalReserva()">RESERVAR HORA</button>
+    </div>
+
+    <div class="servicio-card">
+      <img src="pagina/img/corteniño.jpg" alt="Corte Niños">
+      <h3>Corte Niños</h3>
+      <p>Entendemos que para muchos niños, una visita al barbero puede ser una experiencia nueva y un poco intimidante. Nuestro equipo de barberos experimentados y pacientes se esfuerza por crear un ambiente relajado y acogedor, usando técnicas que minimizan el ruido y el malestar, para que tanto niños como padres se sientan a gusto.</p>
+      <p class="precio">$12.000</p>
+      <button class="reservar-btn" onclick="abrirModalReserva()">RESERVAR HORA</button>
+    </div>
+
+    <div class="servicio-card">
+      <img src="pagina/img/barba.jpg" alt="Perfilado y limpieza de barba">
+      <h3>Barba</h3>
+      <p>Nuestro equipo de barberos especializados ofrece una gama completa de servicios para la barba, desde recortes y delineados meticulosos hasta tratamientos de acondicionamiento de lujo. Utilizamos productos de alta calidad especialmente diseñados para el cuidado de la barba, asegurando que tu vello facial no solo luzca bien, sino también saludable.</p>
+      <p class="precio">$8.000</p>
+      <button class="reservar-btn" onclick="abrirModalReserva()">RESERVAR HORA</button>
+    </div>
+
+    <div class="servicio-card">
+      <img src="pagina/img/cortebarba.jpg" alt="Corte de pelo + barba">
+      <h3>Corte de pelo + barba</h3>
+      <p>Nuestros barberos altamente capacitados y carismáticos están versados en las técnicas más avanzadas para asegurar que tu corte de pelo y tu barba se complementen perfectamente. Comenzamos con una consulta personalizada para entender tus preferencias y necesidades, seguida de un corte de pelo meticuloso que defina tu estilo.</p>
+      <p class="precio">$17.000</p>
+      <button class="reservar-btn" onclick="abrirModalReserva()">RESERVAR HORA</button>
+    </div>
+  </div>
+</section>
+
+<!-- Sección de Barberos -->
+<section class="barberos" id="barberos">
+  <h2>Nuestros Barberos</h2>
+  <div class="barberos-grid-section">
+    <div class="barbero-card">
+      <img src="pagina/img/lista1.jpg" alt="Carlos Mendoza">
+      <h3>Carlos Mendoza</h3>
+      <p class="especialidad">Especialista en cortes clásicos</p>
+      <p class="descripcion">Con más de 8 años de experiencia, Carlos es experto en crear cortes clásicos y elegantes que nunca pasan de moda.</p>
+      <button class="reservar-btn" onclick="abrirModalReserva()">RESERVAR CON CARLOS</button>
+    </div>
+    
+    <div class="barbero-card">
+      <img src="pagina/img/lista2.jpg" alt="Miguel Torres">
+      <h3>Miguel Torres</h3>
+      <p class="especialidad">Experto en barbas y diseños</p>
+      <p class="descripcion">Miguel se especializa en el cuidado y diseño de barbas, creando looks únicos y modernos para cada cliente.</p>
+      <button class="reservar-btn" onclick="abrirModalReserva()">RESERVAR CON MIGUEL</button>
+    </div>
+    
+    <div class="barbero-card">
+      <img src="pagina/img/lista3.jpg" alt="Roberto Silva">
+      <h3>Roberto Silva</h3>
+      <p class="especialidad">Maestro en cortes modernos</p>
+      <p class="descripcion">Roberto es el artista de los cortes modernos y tendencias, siempre al día con las últimas técnicas y estilos.</p>
+      <button class="reservar-btn" onclick="abrirModalReserva()">RESERVAR CON ROBERTO</button>
+    </div>
+  </div>
+</section>
+
+<div class="map-container">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3328.9976655335577!2d-70.6444137032872!3d-33.44936735113726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5d618acb9dd%3A0xd50fa3884292c90e!2sBarber%C3%ADa%20Eros%20estudio!5e0!3m2!1ses-419!2scl!4v1748589694878!5m2!1ses-419!2scl" 
+    width="100%" 
+    height="450" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+
+
+
+<footer class="footer">
+  <p>© 2025 Techsclk.</p>
+  <p>Todos los derechos reservados. Powered by Sclk.</p>
+</footer>
+
+<!-- Modal de Reservas -->
+<div id="modalReserva" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>Sistema de Reservas</h2>
+      <button class="close-btn" onclick="cerrarModal()">&times;</button>
+    </div>
+    
+    <div class="modal-body">
+      <!-- Paso 1: Selección de Servicio -->
+      <div class="paso" id="paso1">
+        <h3>Paso 1: Selecciona tu servicio</h3>
+        <div class="servicios-grid-modal">
+          <div class="servicio-option" data-servicio="Corte Varón" data-precio="12000">
+            <img src="pagina/img/cortepelo.jpg" alt="Corte Varón">
+            <h4>Corte Varón</h4>
+            <p class="precio">$12.000</p>
+          </div>
+          <div class="servicio-option" data-servicio="Corte Niños" data-precio="12000">
+            <img src="pagina/img/corteniño.jpg" alt="Corte Niños">
+            <h4>Corte Niños</h4>
+            <p class="precio">$12.000</p>
+          </div>
+          <div class="servicio-option" data-servicio="Barba" data-precio="8000">
+            <img src="pagina/img/barba.jpg" alt="Barba">
+            <h4>Barba</h4>
+            <p class="precio">$8.000</p>
+          </div>
+          <div class="servicio-option" data-servicio="Corte + Barba" data-precio="17000">
+            <img src="pagina/img/cortebarba.jpg" alt="Corte + Barba">
+            <h4>Corte + Barba</h4>
+            <p class="precio">$17.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso 2: Selección de Barbero -->
+      <div class="paso" id="paso2" style="display: none;">
+        <h3>Paso 2: Selecciona tu barbero</h3>
+        <div class="barberos-grid">
+          <div class="barbero-option" data-barbero="Carlos Mendoza">
+            <img src="pagina/img/lista1.jpg" alt="Carlos Mendoza">
+            <h4>Carlos Mendoza</h4>
+            <p>Especialista en cortes clásicos</p>
+          </div>
+          <div class="barbero-option" data-barbero="Miguel Torres">
+            <img src="pagina/img/lista2.jpg" alt="Miguel Torres">
+            <h4>Miguel Torres</h4>
+            <p>Experto en barbas y diseños</p>
+          </div>
+          <div class="barbero-option" data-barbero="Roberto Silva">
+            <img src="pagina/img/lista3.jpg" alt="Roberto Silva">
+            <h4>Roberto Silva</h4>
+            <p>Maestro en cortes modernos</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso 3: Selección de Fecha -->
+      <div class="paso" id="paso3" style="display: none;">
+        <h3>Paso 3: Selecciona la fecha</h3>
+        <div class="fecha-container">
+          <input type="date" id="fechaReserva" class="fecha-input">
+          <p class="fecha-info">Selecciona una fecha disponible</p>
+        </div>
+      </div>
+
+      <!-- Paso 4: Selección de Hora -->
+      <div class="paso" id="paso4" style="display: none;">
+        <h3>Paso 4: Selecciona la hora</h3>
+        <div class="horas-grid">
+          <button class="hora-btn" data-hora="09:00">09:00</button>
+          <button class="hora-btn" data-hora="09:30">09:30</button>
+          <button class="hora-btn" data-hora="10:00">10:00</button>
+          <button class="hora-btn" data-hora="10:30">10:30</button>
+          <button class="hora-btn" data-hora="11:00">11:00</button>
+          <button class="hora-btn" data-hora="11:30">11:30</button>
+          <button class="hora-btn" data-hora="12:00">12:00</button>
+          <button class="hora-btn" data-hora="12:30">12:30</button>
+          <button class="hora-btn" data-hora="13:00">13:00</button>
+          <button class="hora-btn" data-hora="13:30">13:30</button>
+          <button class="hora-btn" data-hora="14:00">14:00</button>
+          <button class="hora-btn" data-hora="14:30">14:30</button>
+          <button class="hora-btn" data-hora="15:00">15:00</button>
+          <button class="hora-btn" data-hora="15:30">15:30</button>
+          <button class="hora-btn" data-hora="16:00">16:00</button>
+          <button class="hora-btn" data-hora="16:30">16:30</button>
+          <button class="hora-btn" data-hora="17:00">17:00</button>
+          <button class="hora-btn" data-hora="17:30">17:30</button>
+        </div>
+      </div>
+
+      <!-- Paso 5: Datos del Cliente -->
+      <div class="paso" id="paso5" style="display: none;">
+        <h3>Paso 5: Tus datos</h3>
+        <div class="form-container">
+          <div class="form-group">
+            <label for="nombreCliente">Nombre completo *</label>
+            <input type="text" id="nombreCliente" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label for="telefonoCliente">Teléfono *</label>
+            <input type="tel" id="telefonoCliente" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label for="emailCliente">Correo electrónico</label>
+            <input type="email" id="emailCliente" class="form-input">
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso 6: Resumen -->
+      <div class="paso" id="paso6" style="display: none;">
+        <h3>Resumen de tu reserva</h3>
+        <div class="resumen-container">
+          <div class="resumen-item">
+            <strong>Servicio:</strong> <span id="resumenServicio"></span>
+          </div>
+          <div class="resumen-item">
+            <strong>Barbero:</strong> <span id="resumenBarbero"></span>
+          </div>
+          <div class="resumen-item">
+            <strong>Fecha:</strong> <span id="resumenFecha"></span>
+          </div>
+          <div class="resumen-item">
+            <strong>Hora:</strong> <span id="resumenHora"></span>
+          </div>
+          <div class="resumen-item">
+            <strong>Nombre:</strong> <span id="resumenNombre"></span>
+          </div>
+          <div class="resumen-item">
+            <strong>Teléfono:</strong> <span id="resumenTelefono"></span>
+          </div>
+          <div class="resumen-item">
+            <strong>Correo:</strong> <span id="resumenEmail"></span>
+          </div>
+        </div>
+        <div class="resumen-precio">
+          <strong>Precio total: $<span id="resumenPrecio"></span></strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn btn-secondary" id="btnAnterior" onclick="pasoAnterior()" style="display: none;">Anterior</button>
+      <button class="btn btn-primary" id="btnSiguiente" onclick="pasoSiguiente()">Siguiente</button>
+      <button class="btn btn-success" id="btnConfirmar" onclick="confirmarReserva()" style="display: none;">Confirmar Reserva</button>
+    </div>
+  </div>
+</div>
+
+    <script src="pagina/js/scrip.js"></script>
+    <script src="pagina/js/HAMBUR.JS"></script>
+    <script src="pagina/js/agenda.js"></script>
+    <script src="pagina/js/reservas.js"></script>
+</body>
+</html>
